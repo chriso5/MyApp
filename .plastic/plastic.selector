@@ -1,0 +1,3 @@
+repository "Tracking@shoabshaikh10@cloud"
+  path "/"
+    smartbranch "/main"

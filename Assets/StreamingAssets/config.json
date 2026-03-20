@@ -1,0 +1,19 @@
+{
+    "version": "1.0.0",
+    "updateCheckUrl": "https://yourserver.com/api/check-for-updates #TODO",
+    "settings": {
+        "resolutionScale": 0.5,
+        "targetFPS": 15,
+        "uploadTimer": 30,
+        "serverUrl": "http://34.90.108.249:3000/upload",
+        "maxRetries": 3,
+        "retryBaseIntervalSeconds": 60,
+        "maxStorageBytes": 1073741824
+    },
+    "apiKey": "test123",
+    "lastModified": "2025-05-20T11:20:00Z",
+    "debugMode": false,
+    "supportedPlatforms": [
+        "Android"
+    ]
+}
